@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "483660559749",
+    "project_id": "atikinotesflutter",
+    "storage_bucket": "atikinotesflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:483660559749:android:da827f0ea87385ab5380ec",
+        "android_client_info": {
+          "package_name": "com.example.firebase_notes_dubov"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGMXRX6awKPVF63uQ21ovhF3w59RcRbNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
